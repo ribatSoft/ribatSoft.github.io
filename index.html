@@ -345,6 +345,34 @@
             cursor: not-allowed;
         }
 
+        .app-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .btn-privacy {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background-color: transparent;
+            color: var(--accent-blue);
+            padding: 12px 20px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 600;
+            border: 1px solid rgba(0, 210, 255, 0.35);
+            transition: background 0.3s, border-color 0.3s;
+            width: fit-content;
+        }
+
+        .btn-privacy:hover {
+            background-color: rgba(0, 210, 255, 0.08);
+            border-color: var(--accent-blue);
+        }
+
         /* Section app-ads.txt */
         .ads-box {
             background-color: var(--bg-card);
@@ -531,9 +559,14 @@
                         Une application conçue pour aider les utilisateurs dans la révision quotidienne structurée, le suivi de la mémorisation et la planification des cycles de révision du Saint Coran.
                     </p>
                 </div>
-                <a href="https://play.google.com/store/apps/details?id=com.ribatsoft.quranrevision" target="_blank" class="btn-playstore">
+                <div class="app-actions">
+                    <a href="https://play.google.com/store/apps/details?id=com.ribatsoft.quranrevision" target="_blank" class="btn-playstore">
                     <i class="fa-brands fa-google-play"></i> <span data-i18n="btn-playstore">Disponible sur Google Play</span>
                 </a>
+                    <a href="privacy/quran-revision.pdf" target="_blank" rel="noopener" class="btn-privacy">
+                        <i class="fa-solid fa-shield-halved"></i> <span data-i18n="btn-privacy">Politique de confidentialité</span>
+                    </a>
+                </div>
             </div>
 
             <!-- App 2: School Tracker -->
@@ -550,11 +583,40 @@
                         Une application intuitive pour les parents et tuteurs afin d'organiser les études des enfants, tenir des journaux de paiement et suivre facilement les progrès éducatifs.
                     </p>
                 </div>
-                <a href="https://play.google.com/store/apps/details?id=com.ribatsoft.kidsstudypay" target="_blank" class="btn-playstore">
+                <div class="app-actions">
+                    <a href="https://play.google.com/store/apps/details?id=com.ribatsoft.kidsstudypay" target="_blank" class="btn-playstore">
                     <i class="fa-brands fa-google-play"></i> <span data-i18n="btn-playstore">Disponible sur Google Play</span>
                 </a>
+                    <a href="privacy/kids-studypay.pdf" target="_blank" rel="noopener" class="btn-privacy">
+                        <i class="fa-solid fa-shield-halved"></i> <span data-i18n="btn-privacy">Politique de confidentialité</span>
+                    </a>
+                </div>
             </div>
 
+
+            <!-- App 3: Ribat Salat (Wear OS watch face + companion) -->
+            <div class="app-card">
+                <div>
+                    <div class="app-header">
+                        <img src="ribatsalat-icon.png" alt="Ribat Salat Watch Face" class="app-icon">
+                        <div>
+                            <div class="app-title" data-i18n="app3-title">Ribat Salat: Prayer Watch Face</div>
+                            <div class="app-category" data-i18n="app3-cat">Wear OS / Cadran de montre</div>
+                        </div>
+                    </div>
+                    <p class="app-desc" data-i18n="app3-desc">
+                        Un cadran Wear OS qui affiche la prochaine prière avec un compte à rebours, la date hégirienne en arabe et en latin, et le suivi des cinq prières du jour, dans une arche inspirée du Ribat. Horaires calculés sur la montre par l'application compagnon gratuite Ribat Salat: Prayer Times.
+                    </p>
+                </div>
+                <div class="app-actions">
+                    <a href="#" onclick="return false;" class="btn-playstore btn-disabled" aria-disabled="true">
+                        <i class="fa-brands fa-google-play"></i> <span data-i18n="btn-soon">Bientôt disponible</span>
+                    </a>
+                    <a href="privacy/ribat-salat.pdf" target="_blank" rel="noopener" class="btn-privacy">
+                        <i class="fa-solid fa-shield-halved"></i> <span data-i18n="btn-privacy">Politique de confidentialité</span>
+                    </a>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -652,6 +714,10 @@
                 "app2-cat": "Productivity / Management",
                 "app2-desc": "An intuitive helper app for parents and tutors to organize children attendance, keep payment logs, and track educational progress easily.",
                 "btn-soon": "In Development / Coming Soon",
+                "btn-privacy": "Privacy policy",
+                "app3-title": "Ribat Salat: Prayer Watch Face",
+                "app3-cat": "Wear OS / Watch face",
+                "app3-desc": "A Wear OS watch face showing the next prayer with a live countdown, the Hijri date in Arabic and Latin script, and a tracker for the day's five prayers, framed by a Ribat arch. Prayer times are calculated on the watch by the free companion app Ribat Salat: Prayer Times.",
                 "ads-title": "AdMob & Verification",
                 "ads-subtitle": "Official app-ads.txt file hosted for developer identification.",
                 "ads-desc": "This public endpoint verifies Ribatsoft developer ownership for Google AdMob and ad networks:",
@@ -700,6 +766,10 @@
                 "app2-cat": "Productivité / Gestion",
                 "app2-desc": "Une application intuitive pour les parents et tuteurs afin d'organiser la présence des élèves, tenir des journaux de paiement ...",
                 "btn-soon": "En Développement / Bientôt disponible",
+                "btn-privacy": "Politique de confidentialité",
+                "app3-title": "Ribat Salat: Prayer Watch Face",
+                "app3-cat": "Wear OS / Cadran de montre",
+                "app3-desc": "Un cadran Wear OS qui affiche la prochaine prière avec un compte à rebours, la date hégirienne en arabe et en latin, et le suivi des cinq prières du jour, dans une arche inspirée du Ribat. Horaires calculés sur la montre par l'application compagnon gratuite Ribat Salat: Prayer Times.",
                 "ads-title": "AdMob & Vérification",
                 "ads-subtitle": "Fichier officiel app-ads.txt hébergé pour l'identification du développeur.",
                 "ads-desc": "Ce point d'accès public vérifie la propriété développeur de Ribatsoft pour Google AdMob et les réseaux publicitaires :",
@@ -748,6 +818,10 @@
                 "app2-cat": "إنتاجية / إدارة",
                 "app2-desc": "تطبيق سريع ومبسط لأولياء الأمور والمعلمين لتنظيم حضور الأبناء وتسجيل سجلات الدفوعات، .",
                 "btn-soon": "قيد التطوير / قريباً",
+                "btn-privacy": "سياسة الخصوصية",
+                "app3-title": "رباط صلاة – واجهة ساعة للصلاة",
+                "app3-cat": "Wear OS / واجهة ساعة",
+                "app3-desc": "واجهة ساعة Wear OS تعرض الصلاة القادمة مع عدّ تنازلي، والتاريخ الهجري بالعربية واللاتينية، ومسار الصلوات الخمس لليوم، داخل قوس مستوحى من الرباط. تُحسب المواقيت على الساعة بواسطة التطبيق المرافق المجاني Ribat Salat: Prayer Times.",
                 "ads-title": "التحقق و AdMob",
                 "ads-subtitle": "ملف app-ads.txt رسمي للتحقق من ملكية المطور.",
                 "ads-desc": "هذا الرابط العام يثبت ملكية مطور Ribatsoft بالنسبة لشبكة Google AdMob وشبكات الإعلانات:",
